@@ -40,3 +40,6 @@ Q: How to relieve eye strain? A: Rest your eyes, adjust lighting, use proper gla
 Q: What is an eye exam? A: An eye exam checks vision and eye health. It includes tests for acuity, pressure, and retina.
 
 Q: How often should I get an eye exam? A: Adults should get an eye exam every 1-2 years, or more often if advised by a doctor.
+"""
+Q: What is computer vision syndrome? A: Computer vision syndrome includes eye strain, headache, and blurred vision from prolonged screen use. Fix it with proper lighting, screen distance, and frequent breaks.
+Q: How to reduce eye fatigue? A: Use good posture, adjust monitor height, follow the 20-20-20 rule, and use artificial tears if eyes feel dry.

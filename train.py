@@ -20,8 +20,8 @@ def main():
             vocab.append(c)
     vocab = "".join(vocab)
 
-    context = 12
-    hidden = 192
+    context = 16
+    hidden = 384
     model = CharModel(vocab, context=context, hidden=hidden, seed=1)
 
     # Build training examples: window of `context` chars -> next char
@@ -47,7 +47,7 @@ def main():
     rng = np.random.default_rng(0)
     n = len(y)
     batch_size = 64
-    epochs = 400
+    epochs = 600
     lr = 0.05
 
     for epoch in range(1, epochs + 1):
