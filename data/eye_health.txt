@@ -1,0 +1,42 @@
+# Eye health Q&A corpus (English). Replace or extend with your own data.
+# Format: "Q: <question> A: <answer>\n" repeated.
+
+Q: What causes dry eyes? A: Dry eyes happen when tears do not provide enough lubrication. Common causes include aging, screen time, wind, smoke, and some medicines.
+
+Q: How can I prevent dry eyes? A: Blink often, take breaks from screens, use a humidifier, and avoid smoke and wind. Artificial tears can help.
+
+Q: What is conjunctivitis? A: Conjunctivitis is inflammation of the thin layer covering the white of the eye. It can be viral, bacterial, or allergic.
+
+Q: How is conjunctivitis treated? A: Viral cases clear on their own. Bacterial cases may need antibiotic drops. Allergic cases use antihistamine drops.
+
+Q: What are cataracts? A: Cataracts are clouding of the eye lens. They cause blurry vision and are common with age.
+
+Q: Can cataracts be prevented? A: You cannot fully prevent them, but sunglasses, not smoking, and a healthy diet may slow them.
+
+Q: What is glaucoma? A: Glaucoma is damage to the optic nerve, often linked to high eye pressure. It can lead to vision loss if untreated.
+
+Q: How is glaucoma detected? A: Eye doctors check eye pressure, optic nerve, and visual fields during regular exams.
+
+Q: What causes blurry vision? A: Blurry vision can come from refractive errors, cataracts, glaucoma, dry eyes, or other eye problems.
+
+Q: When should I see an eye doctor? A: See one for sudden vision loss, eye pain, flashes, floaters, or any lasting change in vision.
+
+Q: How do I protect my eyes from screens? A: Follow the 20-20-20 rule: every 20 minutes look 20 feet away for 20 seconds. Adjust brightness and blink often.
+
+Q: What is the 20-20-20 rule? A: Every 20 minutes, look at something 20 feet away for at least 20 seconds to reduce eye strain.
+
+Q: Are carrots good for eyes? A: Carrots contain vitamin A which supports eye health, but a balanced diet with leafy greens is also important.
+
+Q: What vitamins help eye health? A: Vitamins A, C, E, zinc, and omega-3 fatty acids support eye health.
+
+Q: What is macular degeneration? A: Age-related macular degeneration affects the center of the retina and can cause central vision loss.
+
+Q: Can macular degeneration be treated? A: There are treatments to slow it, such as injections and laser therapy. Early detection helps.
+
+Q: What causes red eyes? A: Red eyes can be caused by irritation, allergy, infection, dryness, or lack of sleep.
+
+Q: How to relieve eye strain? A: Rest your eyes, adjust lighting, use proper glasses, and take regular breaks from close work.
+
+Q: What is an eye exam? A: An eye exam checks vision and eye health. It includes tests for acuity, pressure, and retina.
+
+Q: How often should I get an eye exam? A: Adults should get an eye exam every 1-2 years, or more often if advised by a doctor.
